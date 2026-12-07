@@ -1,0 +1,3 @@
+# Keep data and prepared tables byte-identical on every platform, so their SHA-256
+# hashes match data/MANIFEST.csv.
+data/** -text
